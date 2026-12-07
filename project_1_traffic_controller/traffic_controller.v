@@ -1,4 +1,4 @@
-// if anyone reviewing or reading this must read first the README.md
+// if anyone reviewing or reading this must read first the README1.md
 module traffic_controller #(
 parameter GREEN_MAIN_TIMET = 120, YELLOW_MAIN_TIMET = 20 , GREEN_SMALL_TIMET = 60, YELLOW_SMALL_TIMET = 20 
 )(
