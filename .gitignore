@@ -6,3 +6,13 @@ project_1_traffic_controller/flow of project.txt
 project_1_traffic_controller/flow of project.txt
 *.dot
 *.json
+# Ignore Vivado generated simulation and run folders
+project_1_traffic_controller/traffic_sim/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.jou
+*.log
+*.str
