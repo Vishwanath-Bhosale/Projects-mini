@@ -16,3 +16,4 @@ project_1_traffic_controller/traffic_sim/
 *.jou
 *.log
 *.str
+/project_2_8bit_alu/8 bit alu
